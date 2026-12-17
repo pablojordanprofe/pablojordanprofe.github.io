@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.pablojordanprofe.pjp",
+        "sha256_cert_fingerprints": ["09:3D:0E:89:4B:B5:5F:BF:3F:E3:5B:33:B5:3F:9F:BC:3A:DF:4D:E1:DF:37:75:5E:E8:28:E5:C0:E9:EE:96:DE"]
+      }
+    }]
